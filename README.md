@@ -17,7 +17,7 @@ to sink the other across three tides takes the harbour.
 
 ## Run it
 
-Open `game/index.html` in a desktop browser, or serve the folder:
+Serve the folder (ES modules need http, not file://):
 
 ```sh
 node serve.ts
